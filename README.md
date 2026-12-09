@@ -367,7 +367,7 @@ proceedings.neurips.cc+1
 
 ---
 
-## ⭐ Acknowledgment
+##  Acknowledgment
 
 This research builds upon publicly available benchmark datasets and established developments in transformer-based language modeling.
 
