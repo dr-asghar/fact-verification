@@ -1,4 +1,4 @@
-# 🔍 Towards Reliable Automated Fact Verification Through Evidence-Based Verdict Prediction
+#  Towards Reliable Automated Fact Verification Through Evidence-Based Verdict Prediction
 
 <p align="center">
 
@@ -10,7 +10,7 @@ Leveraging DeBERTa-v3-large, Natural Language Processing, and Benchmark Datasets
 
 ---
 
-## 📌 Table of Contents
+##  Table of Contents
 
 - [Project Overview](#-project-overview)
 - [Research Motivation](#-research-motivation)
@@ -30,7 +30,7 @@ Leveraging DeBERTa-v3-large, Natural Language Processing, and Benchmark Datasets
 
 ---
 
-## 📖 Project Overview
+##  Project Overview
 
 Automated Fact Verification (AFV) is an important research area in Artificial Intelligence (AI) and Natural Language Processing (NLP). Its primary goal is to determine whether a given claim is supported, refuted, or cannot be verified using available evidence.
 
@@ -45,7 +45,7 @@ To evaluate the framework across different fact-verification settings, experimen
 
 The research focuses on classification performance, evidence-based verdict prediction, and the reliability of automated fact verification across different datasets.
 
-### 🎯 Research Highlights
+###  Research Highlights
 
 | Component | Description |
 |---|---|
@@ -59,7 +59,7 @@ The research focuses on classification performance, evidence-based verdict predi
 
 ---
 
-## 💡 Research Motivation
+##  Research Motivation
 
 The increasing volume of information available online makes identifying misleading, unsupported, and false claims increasingly challenging.
 
@@ -71,7 +71,7 @@ The central motivation is to investigate not only how accurately a model classif
 
 ---
 
-## 🎯 Research Objectives
+##  Research Objectives
 
 The primary objectives of this research are:
 
@@ -87,7 +87,7 @@ The primary objectives of this research are:
 
 ---
 
-## 📚 Research Datasets
+##  Research Datasets
 
 The proposed framework is evaluated using two benchmark datasets representing different fact-verification settings.
 
@@ -126,7 +126,7 @@ The classification task includes four verdict categories:
 
 ---
 
-## ⚙️ Proposed Methodology
+##  Proposed Methodology
 
 The proposed framework employs DeBERTa-v3-large as its underlying transformer architecture for evidence-based verdict prediction.
 
@@ -164,7 +164,7 @@ The complete research methodology and model architecture diagrams are provided i
 
 ---
 
-## 🧠 Model Architecture
+##  Model Architecture
 
 The framework utilizes **DeBERTa-v3-large**, a transformer-based pretrained language model, as its underlying architecture.
 
@@ -184,7 +184,7 @@ The model is investigated separately across the FEVER and AVeriTeC classificatio
 
 ---
 
-## 📊 Experimental Results
+##  Experimental Results
 
 The following table summarizes the reported experimental results obtained on the filtered development sets.
 
@@ -209,7 +209,7 @@ The framework achieved 80.57% accuracy and a 61.16% Macro-F1 score on the filter
 
 ---
 
-## 📈 Evaluation Metrics
+##  Evaluation Metrics
 
 The framework uses established classification metrics to assess model performance.
 
@@ -225,7 +225,7 @@ Macro-F1 is particularly important for evaluating datasets where class distribut
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 The repository is organized to make the research implementation, experimental outputs, and supporting documentation easier to navigate.
 
@@ -257,7 +257,7 @@ automated-fact-verification/
 
 *Note: This represents the intended repository organization. Only files actually uploaded to the repository should be listed as available resources.*
 
-### 📂 Directory Description
+###  Directory Description
 
 | Directory / File | Purpose |
 |---|---|
@@ -270,7 +270,7 @@ automated-fact-verification/
 
 ---
 
-## 🚀 Installation and Usage
+##  Installation and Usage
 
 Follow these steps to access and run the project.
 
@@ -309,26 +309,8 @@ Run the notebook cells sequentially, subject to the required dataset access, mod
 
 ---
 
-## 🔬 Reproducibility
 
-Reproducibility is an important consideration in experimental machine learning research.
-
-The repository provides research notebooks and supporting materials to document the experimental implementation.
-
-For complete reproducibility, the following information should be maintained:
-
-- Dataset versions and experimental data splits.
-- Data preprocessing and input preparation procedures.
-- Model configuration and hyperparameters.
-- Training and evaluation settings.
-- Random seeds and software versions.
-- Evaluation procedures and reported metrics.
-
-The availability of these details helps researchers understand, reproduce, and further investigate the experimental findings.
-
----
-
-## ⚠️ Research Limitations
+## Research Limitations
 
 Despite promising experimental results, automated fact verification remains a challenging research problem.
 
@@ -344,7 +326,7 @@ These challenges highlight the need for continued research into reliable and evi
 
 ---
 
-## 🛠️ Technologies and Tools
+##  Technologies and Tools
 
 The project utilizes the following technologies and frameworks:
 
@@ -361,13 +343,15 @@ The project utilizes the following technologies and frameworks:
 
 ---
 
-## 📖 References
+##  References
 
-1. Thorne, J., et al. (2018). *FEVER: a Large-scale Dataset for Fact Extraction and VERification.* Proceedings of NAACL-HLT.
+1. Thorne, J., Vlachos, A., Christodoulopoulos, C., & Mittal, A. (2018). FEVER: A large-scale dataset for fact extraction and VERification. Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long Papers), 809–819. https://doi.org/10.18653/v1/N18-1074 
+ACL Anthology
 
-2. Schlichtkrull, M., et al. (2023). *AVeriTeC: A Dataset for Real-world Claim Verification with Evidence from the Web.*
+2. Schlichtkrull, M., Guo, Z., & Vlachos, A. (2023). AVeriTeC: A dataset for real-world claim verification with evidence from the web. Advances in Neural Information Processing Systems, 36. https://doi.org/10.52202/075280-2842 
+proceedings.neurips.cc+1
 
-3. He, P., Liu, X., Gao, J., and Chen, W. (2021). *DeBERTa: Decoding-enhanced BERT with Disentangled Attention.* International Conference on Learning Representations (ICLR).
+3. He, P., Liu, X., Gao, J., & Chen, W. (2021). DeBERTa: Decoding-enhanced BERT with disentangled attention. International Conference on Learning Representations (ICLR). https://openreview.net/forum?id=XPZIaotutsD
 
 ---
 
