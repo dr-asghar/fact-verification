@@ -1,0 +1,35 @@
+
+# Core Python libraries
+numpy
+pandas
+scipy
+scikit-learn
+
+# Deep Learning
+torch
+torchvision
+
+# NLP and Transformer Models
+transformers
+tokenizers
+datasets
+sentencepiece
+accelerate
+evaluate
+
+# Jupyter Notebook
+jupyter
+ipykernel
+ipywidgets
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Evaluation and Metrics
+seqeval
+
+# Utilities
+tqdm
+requests
+PyYAML
